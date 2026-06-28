@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PDF Compress": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
